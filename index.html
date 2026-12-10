@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nixify | Business Solutions</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f8fc;
+            color: #101828;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #526dff;
+        }
+
+        nav a {
+            margin-left: 25px;
+            color: #344054;
+            text-decoration: none;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #eef1ff;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #667085;
+            line-height: 1.7;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #526dff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 280px;
+            box-shadow: 0 4px 15px #0000000d;
+        }
+
+        .contact {
+            text-align: center;
+            padding: 60px 20px;
+            background: #101828;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #080d18;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Nixify</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Nixify</h1>
+
+        <p>
+            Smart solutions for your business.<br>
+            Discover quality, creativity and innovation.
+        </p>
+
+        <a href="#services" class="button">Explore Services</a>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <p>Discover what Nixify can offer you.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Quality Products</h3>
+                <p>Explore our range of quality products.</p>
+            </div>
+
+            <div class="card">
+                <h3>Professional Services</h3>
+                <p>Solutions designed to meet your needs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Customer Support</h3>
+                <p>We are here to help you.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Let's Connect</h2>
+
+        <p>Contact Nixify to learn more about our services.</p>
+
+        <a href="mailto:hello@example.com" class="button">
+            Contact Us
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Nixify. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
